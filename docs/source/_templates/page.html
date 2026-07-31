@@ -1,0 +1,9 @@
+{% extends "!page.html" %}
+
+{# Append the logo credit to Furo's stock footer rather than replacing it. #}
+{% block footer %}
+  {{ super() }}
+  {% if logo_credit %}
+  <div class="qheat-credit">Logo by {{ logo_credit }}.</div>
+  {% endif %}
+{% endblock footer %}

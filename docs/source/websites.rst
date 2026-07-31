@@ -1,105 +1,172 @@
 Websites
 ========
 
-Useful websites for the aspiring astroparticlenaut
-
-
+Useful websites for the aspiring astroparticlenaut.
 
 Physics
 -------
 
-`PPPC4DMID <http://www.marcocirelli.net/PPPC4DMID.html>`_
-    The poor particle physicist's cookbook for dark matter indirect detection is a repository of pre-computed results, written and maintained by Marco Cirelli. 
+.. grid:: 1 2 2 2
+   :gutter: 3
 
+   .. grid-item-card:: PPPC4DMID
+      :link: https://www.marcocirelli.net/PPPC4DMID.html
+      :link-type: url
 
-`Cosmic ray database <https://lpsc.in2p3.fr/crdb/>`_
-    A useful database of cosmic ray data.
+      The poor particle physicist's cookbook for dark matter indirect
+      detection is a repository of pre-computed results, written and
+      maintained by Marco Cirelli.
 
-`Paperscape <http://paperscape.org>`_
-    A map of the arXiv. Wonderful!
+   .. grid-item-card:: Cosmic ray database
+      :link: https://lpsc.in2p3.fr/crdb/
+      :link-type: url
 
-`Particle Data Group <https://pdg.lbl.gov/>`_
-    This hosts the reviews preformed by the PDG, containing all info particle
-    physics. You can get a quick link to their table of
-    `Physical Constants <https://pdg.lbl.gov/2023/web/viewer.html?file=%2F2023/reviews/rpp2022-rev-phys-constants.pdf>`_
-    and
-    `Astrophysical Constants <https://pdg.lbl.gov/2023/web/viewer.html?file=%2F2023/reviews/rpp2022-rev-astrophysical-constants.pdf>`_.
-    In addition, their handbook can be ordered for free from
-    `here <https://pdg.lbl.gov/2023/receive_our_products.html>`_.
+      A useful database of cosmic ray data.
 
+   .. grid-item-card:: Paperscape
+      :link: http://paperscape.org
+      :link-type: url
 
-`Loopedia <https://loopedia.mpp.mpg.de/>`_
-    This is a repository of different QFT loops that can be searched for
-    existing calculations. The loops are sorted by their graph, see
-    [`arXiv:1709.01266 <https://arxiv.org/abs/1709.01266>`_] for details.
+      A map of the arXiv. Wonderful!
 
-Writing Help
+   .. grid-item-card:: Loopedia
+      :link: https://loopedia.mpp.mpg.de/
+      :link-type: url
+
+      A repository of different QFT loops that can be searched for existing
+      calculations. The loops are sorted by their graph; see
+      arXiv:1709.01266 for details.
+
+.. card:: Particle Data Group
+   :link: https://pdg.lbl.gov/
+   :link-type: url
+
+   This hosts the reviews performed by the PDG, containing all info particle
+   physics.
+
+Quick links into the PDG reviews:
+
+* `Physical Constants <https://pdg.lbl.gov/2023/web/viewer.html?file=%2F2023/reviews/rpp2022-rev-phys-constants.pdf>`_
+* `Astrophysical Constants <https://pdg.lbl.gov/2023/web/viewer.html?file=%2F2023/reviews/rpp2022-rev-astrophysical-constants.pdf>`_
+* Their handbook can be ordered for free from `here <https://pdg.lbl.gov/2023/receive_our_products.html>`_.
+
+Writing help
 ------------
 
-`Detexify LaTeX Handwriting <http://detexify.kirelabs.org/classify.html>`_
-    Uses image recognition to guess what symbol you draw, and tell you both
-    what its LaTeX name is and which package needs to be loaded to use the
-    symbol.
+.. grid:: 1 2 2 2
+   :gutter: 3
 
-`Coblis <https://www.color-blindness.com/coblis-color-blindness-simulator/>`_
-    Colour Vision Deficiency (CVD) simulator Coblis. Upload a picture and see
-    what it looks like with CVD. Useful for testing your plots against various
-    types of CVD.
+   .. grid-item-card:: Detexify LaTeX Handwriting
+      :link: https://detexify.kirelabs.org/classify.html
+      :link-type: url
 
-`Choosing Colormaps in Matplotlib <https://matplotlib.org/stable/tutorials/colors/colormaps.html>`_
-    Matplotlib page regarding how to pick various continuous and discrete
-    colour maps. Useful for understanding which colour map suits your data
-    best.
+      Uses image recognition to guess what symbol you draw, and tells you
+      both what its LaTeX name is and which package needs to be loaded to
+      use the symbol.
 
-`Colormap reference <https://matplotlib.org/stable/gallery/color/colormap_reference.html>`_
-    Matplotlib page with all the built in colour maps in a sample image. You
-    can download the sample image and upload it to Coblis to see what each map
-    looks like in various CVDs.
+   .. grid-item-card:: Coblis
+      :link: https://www.color-blindness.com/coblis-color-blindness-simulator/
+      :link-type: url
 
-`Coolors Colour Picker <https://coolors.co/>`_
-    A website that can automatically generate colour palets for plotting,
-    poster, and presentations. You can lock one or more colours and continue
-    generating until you find a set you like.
+      Colour Vision Deficiency (CVD) simulator. Upload a picture and see
+      what it looks like with CVD. Useful for testing your plots against
+      various types of CVD.
 
-Programming Help
+   .. grid-item-card:: Choosing Colormaps in Matplotlib
+      :link: https://matplotlib.org/stable/tutorials/colors/colormaps.html
+      :link-type: url
+
+      How to pick various continuous and discrete colour maps. Useful for
+      understanding which colour map suits your data best.
+
+   .. grid-item-card:: Colormap reference
+      :link: https://matplotlib.org/stable/gallery/color/colormap_reference.html
+      :link-type: url
+
+      All the built-in colour maps in a sample image. You can download the
+      sample image and upload it to Coblis to see what each map looks like
+      in various CVDs.
+
+   .. grid-item-card:: Coolors Colour Picker
+      :link: https://coolors.co/
+      :link-type: url
+
+      Automatically generates colour palettes for plotting, posters, and
+      presentations. You can lock one or more colours and continue
+      generating until you find a set you like.
+
+Programming help
 ----------------
 
-`Learn X in Y Minutes <https://learnxinyminutes.com/>`_
-    where `X` is some programming language. Very helpful for quickly getting up
-    to speed with a new language. If you're here there's a good chance you're
-    learning `Fortran <https://learnxinyminutes.com/docs/fortran90/>`_, though
-    there are other useful entries like
-    `LaTeX <https://learnxinyminutes.com/docs/latex/>`_,
-    `Bash <https://learnxinyminutes.com/docs/bash/>`_,
-    `Git <https://learnxinyminutes.com/docs/git/>`_, and
-    `Make <https://learnxinyminutes.com/docs/make/>`_.
+.. grid:: 1 2 2 2
+   :gutter: 3
 
-`Explain Shell <https://explainshell.com/>`_
-    Copy and paste BASH shell lines here to get a command-by-command breakdown
-    of what each command and its arguments are doing.
+   .. grid-item-card:: Explain Shell
+      :link: https://explainshell.com/
+      :link-type: url
 
-`Bash Cheatsheet <https://devhints.io/bash>`_
-    Useful for Bash scripting if you've forgotten some syntax.
+      Copy and paste Bash shell lines here to get a command-by-command
+      breakdown of what each command and its arguments are doing.
 
-`Interactive Git Tutorial <https://learngitbranching.js.org/>`_
-    Gamified interactive tutorial from basic to advanced Git usage. By the end
-    you'll understand ``revert``, ``reset``, and ``cherry-pick``!
+   .. grid-item-card:: Bash Cheatsheet
+      :link: https://devhints.io/bash
+      :link-type: url
 
-`Regex Learn <https://regexlearn.com/>`_
-    Interactive tutorial that covers regular expressions (regex). Very useful
-    to understand and make use of in commands like ``grep`` and ``sed``.
+      Useful for Bash scripting if you've forgotten some syntax.
 
+   .. grid-item-card:: Interactive Git Tutorial
+      :link: https://learngitbranching.js.org/
+      :link-type: url
+
+      Gamified interactive tutorial from basic to advanced Git usage. By the
+      end you'll understand ``revert``, ``reset``, and ``cherry-pick``!
+
+   .. grid-item-card:: Regex Learn
+      :link: https://regexlearn.com/
+      :link-type: url
+
+      Interactive tutorial covering regular expressions (regex). Very useful
+      to understand and make use of in commands like ``grep`` and ``sed``.
+
+.. card:: Learn X in Y Minutes
+   :link: https://learnxinyminutes.com/
+   :link-type: url
+
+   Where ``X`` is some programming language. Very helpful for quickly getting
+   up to speed with a new language.
+
+If you're here there's a good chance you're learning
+`Fortran <https://learnxinyminutes.com/docs/fortran90/>`_, though there are
+other useful entries like
+`LaTeX <https://learnxinyminutes.com/docs/latex/>`_,
+`Bash <https://learnxinyminutes.com/docs/bash/>`_,
+`Git <https://learnxinyminutes.com/docs/git/>`_, and
+`Make <https://learnxinyminutes.com/docs/make/>`_.
 
 Frontenac
 ---------
 
-`Frontenac Wiki <https://cac.queensu.ca/wiki/index.php/Main_Page>`_
-    Good resource for questions regarding the Frontenac Cluster.
+See also our own :doc:`Frontenac tips and tricks <frontenac>`.
 
-`Frontenac Meter <https://cac.queensu.ca/frontenac-platform/frontenac-cluster-meter/>`_
-    Web-based GUI showing the CPU and RAM usage of each node on Frontenac, no
-    need to log in to Frontenac to see if it's busy currently.
+.. grid:: 1 2 2 3
+   :gutter: 3
 
-`SLURM Documentation <https://slurm.schedmd.com/documentation.html>`_
-    Extra info regarding Frontenac's job scheduler. You can look here for info
-    on the commands you can run through SLURM.
+   .. grid-item-card:: Frontenac Wiki
+      :link: https://info.cac.queensu.ca/index.php/Main_Page
+      :link-type: url
+
+      Good resource for questions regarding the Frontenac cluster.
+
+   .. grid-item-card:: Frontenac Meter
+      :link: https://cac.queensu.ca/systems/traditional-hpc/frontenac-cluster-load/
+      :link-type: url
+
+      Web-based GUI showing the CPU and RAM usage of each node on Frontenac,
+      so you can see if it's busy without logging in.
+
+   .. grid-item-card:: SLURM Documentation
+      :link: https://slurm.schedmd.com/documentation.html
+      :link-type: url
+
+      Extra info on Frontenac's job scheduler, and the commands you can run
+      through SLURM.

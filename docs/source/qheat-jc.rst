@@ -1,5 +1,5 @@
 QHEAT Journal Club
-===============
+==================
 We host our journal club over on
 `Benty Fields <https://www.benty-fields.com/>`_. From there you can make an
 account and join via the **Journal Clubs** tab. We vote for papers and usually
@@ -60,9 +60,9 @@ Author Identifiers
 arXiv also has the functionality to create an
 `author identifier <https://info.arxiv.org/help/author_identifiers.html>`_ page
 summarizing your arXiv submissions.
-Once you enable yours, the page `<https://arxiv.org/a/lastname_first_n>`_ is
+Once you enable yours, the page ``https://arxiv.org/a/lastname_first_n`` is
 created, where the complete last name and first name's initial are printed in
-ASCII and Identifiers are indexed starting at `n=1`.
+ASCII and identifiers are indexed starting at ``n=1``.
 
-This can then be subscribed to as an ATOM feed by adding `.atom2` to the end of
-the Author identifier: `<https://arxiv.org/a/lastname_first_n.atom2>`_.
+This can then be subscribed to as an ATOM feed by adding ``.atom2`` to the end
+of the author identifier: ``https://arxiv.org/a/lastname_first_n.atom2``.

@@ -1,0 +1,153 @@
+/* QHEAT wiki styling: a thin layer on top of Furo + sphinx-design. */
+
+/* --------------------------------------------------------------------------
+   Palette
+   -------------------------------------------------------------------------- */
+
+body {
+  --qheat-blue: #11335d;
+  --qheat-gold: #eeb111;
+  --qheat-red: #b90e31;
+
+  /* Make sphinx-design components follow Furo's light/dark switch instead of
+     carrying their own hard-coded colours. */
+  --sd-color-card-background: var(--color-background-secondary);
+  --sd-color-card-border: var(--color-background-border);
+  --sd-color-card-border-hover: var(--color-brand-content);
+  --sd-color-card-text: var(--color-foreground-primary);
+  --sd-color-card-header: transparent;
+  --sd-color-shadow: rgba(17, 51, 93, 0.14);
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar
+   -------------------------------------------------------------------------- */
+
+/* The logo is a wordmark, so let it use the full sidebar width. */
+.sidebar-logo-container {
+  max-width: 100%;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.sidebar-logo {
+  max-width: 100%;
+}
+
+/* The wordmark already says "QHEAT", so the brand text below it is redundant.
+   Keep it in the accessibility tree rather than removing it outright. */
+.sidebar-brand-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Tricolour rule under the brand, as a bit of Queen's flavour. */
+.sidebar-brand {
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(
+      to right,
+      var(--qheat-blue) 0 33.3%,
+      var(--qheat-gold) 33.3% 66.6%,
+      var(--qheat-red) 66.6% 100%
+    )
+    1;
+}
+
+/* --------------------------------------------------------------------------
+   Cards
+   -------------------------------------------------------------------------- */
+
+.sd-card {
+  border-radius: 0.5rem;
+  transition: transform 150ms ease, box-shadow 150ms ease,
+    border-color 150ms ease;
+}
+
+.sd-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px var(--sd-color-shadow);
+}
+
+.sd-card .sd-card-title {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Cards whose whole body is a link shouldn't look like a wall of blue. */
+.sd-card .sd-card-title a,
+a.sd-stretched-link,
+.sd-card a.reference.external {
+  text-decoration: none;
+}
+
+.sd-card-body {
+  font-size: 0.9rem;
+}
+
+/* Kill the underline-on-hover jitter inside cards. */
+.sd-card:hover .sd-card-title a {
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   Link lists (the "name + description" definition lists used for resources)
+   -------------------------------------------------------------------------- */
+
+article dl.qheat-links > dt {
+  font-weight: 600;
+  margin-top: 1.1rem;
+}
+
+article dl.qheat-links > dd {
+  margin-left: 1.25rem;
+  color: var(--color-foreground-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Glossary
+   -------------------------------------------------------------------------- */
+
+dl.glossary > dt {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-top: 1.4rem;
+  padding-left: 0.6rem;
+  border-left: 3px solid var(--color-brand-primary);
+}
+
+dl.glossary > dd {
+  margin-left: 0.6rem;
+}
+
+/* --------------------------------------------------------------------------
+   Landing page
+   -------------------------------------------------------------------------- */
+
+.qheat-tagline {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--color-foreground-secondary);
+}
+
+/* The homepage toctree is duplicated by the sidebar; keep it out of the way. */
+.qheat-hidden-toc {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Footer credit
+   -------------------------------------------------------------------------- */
+
+.qheat-credit {
+  margin-top: -0.75rem;
+  padding-bottom: 1rem;
+  font-size: 0.8125rem;
+  color: var(--color-foreground-muted);
+}

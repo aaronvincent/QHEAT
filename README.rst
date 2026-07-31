@@ -1,46 +1,85 @@
-Template for the Read the Docs tutorial
-=======================================
+QHEAT Group Wiki
+================
 
-This GitHub template includes fictional Python library
-with some basic Sphinx docs.
+Source for the wiki of the Queen's University High Energy and Astroparticle
+Theory (QHEAT) group, built with `Sphinx <https://www.sphinx-doc.org>`_ and
+hosted on Read the Docs.
 
-Read the tutorial here:
+The site is built automatically from the ``main`` branch, so anything merged
+here goes live.
 
-https://docs.readthedocs.io/en/stable/tutorial/
+Editing a page
+--------------
 
-Getting Started
----------------
+The quickest route: open the page you want on the live site and click
+**Edit this page** in the right-hand sidebar. That takes you straight to the
+GitHub editor for the corresponding ``.rst`` file.
 
-To start editing the group wiki, you'll need Python with **Sphinx** installed.
-This can be done through ``pip``, and involves installing the packages
-``sphinx`` and ``sphinx-rtd-theme``.
-You will also need ``sphinx-copybutton`` as well.
+The pages live in ``docs/source``, with the homepage in ``index.rst``. To add a
+new page, create a new ``.rst`` file alongside the others and add its filename
+to the ``.. toctree::`` at the bottom of ``index.rst``.
 
-Alternatively, you can get all the Python dependences in a virtual environment
-by running the following commands in the repository's root folder ::
+Building locally
+----------------
+
+Set up a virtual environment in the repository root ::
 
     python3 -m venv .venv
     source .venv/bin/activate
     pip install -r requirements.txt
-    deactivate
 
-This virtual environment can be used to build the website locally to view edits
-you have made.
-To activate it ``source`` the activation script in the ``/.venv/bin/``
-directory, and to deactivate it run ``deactivate`` in the terminal.
+Then build ::
 
-The pages can be found in the ``/docs/source`` directory, with the homepage
-labeled ``index.rst``.
-The existing pages can be edited in place to update them, and a new page can be
-created by creating a new ``.rst`` file alongside the others and adding the
-filename to the ``.. toctree::`` table of contents in ``index.rst``.
+    cd docs
+    make html
 
-To build the website pages, simply ``cd`` into the ``docs`` directory and run
-``make html``.
-If you also want to build a LaTeX pdf version of the docs, run
-``make latexpdf``.
-The built files can be viewed in ``/docs/build``.
-To view the website, you can just open ``/docs/build/html/index.html`` in a
-browser.
-You can keep this *local version* of the website open and simply refresh the
-page to see changes you make after re-building.
+Open ``docs/build/html/index.html`` in a browser. You can leave that tab open
+and refresh after each rebuild. ``make latexpdf`` produces a PDF instead, and
+``make linkcheck`` reports any links that have rotted.
+
+Run ``deactivate`` to leave the virtual environment.
+
+What's available when writing
+-----------------------------
+
+Beyond stock reStructuredText, these extensions are enabled:
+
+`sphinx-design <https://sphinx-design.readthedocs.io>`_
+    ``grid`` / ``card`` directives, used for the link listings on the
+    Websites, Software, and home pages, plus the ``:octicon:`` icon role.
+
+`sphinx-copybutton <https://sphinx-copybutton.readthedocs.io>`_
+    Adds a copy button to code blocks, stripping shell prompts.
+
+`sphinx-togglebutton <https://sphinx-togglebutton.readthedocs.io>`_
+    ``.. dropdown::``-style collapsible content.
+
+``sphinx.ext.mathjax``
+    Inline and display math, e.g. ``:math:`M_{200}```.
+
+The glossary uses Sphinx's ``.. glossary::`` directive, so entries sort
+themselves alphabetically and any page can link to one with ``:term:`Blazar```.
+
+Theme and logo
+--------------
+
+The site uses `Furo <https://pradyunsg.me/furo/>`_, configured in
+``docs/source/conf.py``. Colours, the logo, and the favicon live in
+``docs/source/_static``, and the footer credit is added by the small template
+override in ``docs/source/_templates/page.html``.
+
+**The QHEAT logo is by Zac Picker.**
+
+``favicon.png`` is cropped from the ``Q`` of the wordmark. If the logo is ever
+replaced, regenerate it with ::
+
+    pip install pillow
+    python - <<'EOF'
+    from PIL import Image
+    im = Image.open("docs/source/_static/qheat-logo.png").convert("RGBA")
+    q = im.crop((0, 0, 620, 898))
+    side = max(q.size)
+    sq = Image.new("RGBA", (side, side), (0, 0, 0, 0))
+    sq.paste(q, ((side - q.size[0]) // 2, (side - q.size[1]) // 2))
+    sq.resize((256, 256), Image.LANCZOS).save("docs/source/_static/favicon.png")
+    EOF
