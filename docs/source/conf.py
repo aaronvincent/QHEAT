@@ -37,6 +37,8 @@ html_theme = 'furo'
 html_title = 'QHEAT'
 html_static_path = ['_static']
 html_css_files = ['custom.css']
+# Copied verbatim to the build root (standalone pages, not linked from the docs).
+html_extra_path = ['_extra']
 html_logo = '_static/qheat-logo.png'
 # Cropped from the "Q" of the logo; regenerate with the snippet in the README.
 html_favicon = '_static/favicon.png'
