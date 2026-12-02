@@ -31,6 +31,8 @@ Dark Matter
 
 `Indirect Detection of Dark Matter <https://inspirehep.net/literature/1630762>`_ (Tracy Slatyer)
 
+`Introduction to Dark Matter: Evidence, Candidates, and Experimental Searches <https://link.springer.com/book/10.1007/978-3-032-28881-3>`_ (Laura Baudis; book, Springer Lecture Notes in Physics)
+
 .. _dminstars:
 
 .. Dark Matter in Stars
